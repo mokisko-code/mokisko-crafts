@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MO KISKO CRAFTS | Authentic Maasai Beadwork & Modern Fashion</title>
+    <meta name="description" content="Discover premium, handmade Maasai beadwork in Kenya. From beaded shoes and African jewelry to custom phone and laptop cases. Where Heritage Meets Creative Blooms.">
+    <meta name="keywords" content="Maasai beadwork Kenya, Handmade African crafts, leather sandals Kenya, Maasai necklaces, African jewelry, Custom bead designs, Phone case bead art, Laptop case decoration, MO KISKO CRAFTS">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #FAFAFA; color: #111111; }
+        .serif-title { font-family: 'Cormorant Garamond', serif; }
+        .maasai-pattern {
+            background-color: #D2143A;
+            background-image: linear-gradient(45deg, #111111 25%, transparent 25%), linear-gradient(-45deg, #111111 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #111111 75%), linear-gradient(-45deg, transparent 75%, #111111 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-[#111111] text-white text-xs tracking-widest py-2 px-4 text-center border-b border-[#D4AF37]">
+        ✨ WE SHIP WORLDWIDE | CUSTOM MAASAI ARTISTRY DESIGNED FOR YOU
+    </div>
+
+    <!-- NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl px-4 sm:px-6 lg:px-8 mx-auto flex justify-between items-center h-20">
+            <!-- Brand Identity -->
+            <a href="#" class="flex flex-col">
+                <span class="serif-title text-2xl font-bold tracking-wider text-[#111111]">MO KISKO <span class="text-[#D2143A]">CRAFTS</span></span>
+                <span class="text-[9px] uppercase tracking-[0.25em] text-[#4A3B32] -mt-1">Where Heritage Meets Creative Blooms</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex space-x-8 text-xs font-semibold tracking-widest uppercase">
+                <a href="#" class="text-[#D2143A] transition">Home</a>
+                <a href="#shop" class="text-gray-700 hover:text-[#D2143A] transition">Shop</a>
+                <a href="#about" class="text-gray-700 hover:text-[#D2143A] transition">Our Story</a>
+                <a href="#custom" class="text-gray-700 hover:text-[#D2143A] transition">Custom Orders</a>
+                <a href="#blog" class="text-gray-700 hover:text-[#D2143A] transition">Heritage Blog</a>
+                <a href="#contact" class="text-gray-700 hover:text-[#D2143A] transition">Contact</a>
+            </nav>
+
+            <!-- Action Icons -->
+            <div class="flex items-center space-x-4 text-gray-800">
+                <button class="hover:text-[#D2143A] transition"><i class="fa-solid fa-magnifying-glass text-lg"></i></button>
+                <div class="relative cursor-pointer hover:text-[#D2143A] transition" onclick="toggleCart()">
+                    <i class="fa-solid fa-bag-shopping text-lg"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-[#D2143A] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                </div>
+                <button class="md:hidden text-2xl" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-[#111111] text-white min-h-[85vh] flex items-center overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-cover bg-center mix-blend-luminosity" style="background-image: url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=2070');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#111111] via-[#111111]/80 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-[#D4AF37] text-xs font-semibold uppercase tracking-[0.3em] block">Exclusive Handcrafted Beadwork</span>
+                <h1 class="serif-title text-4xl sm:text-6xl font-light leading-tight">
+                    Handcrafted Maasai Art <br><span class="italic font-normal text-[#D2143A]">for Modern Living</span>
+                </h1>
+                <p class="text-gray-300 text-sm sm:text-base max-w-md font-light leading-relaxed">
+                    Discover unique, luxury beadwork creations where rich African heritage seamlessly blends with modern contemporary creativity.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#shop" class="bg-[#D2143A] text-white px-8 py-3 text-xs font-semibold uppercase tracking-widest hover:bg-white hover:text-[#111111] transition duration-300 shadow-lg">Shop Collection</a>
+                    <a href="#custom" class="border border-white/60 text-white px-8 py-3 text-xs font-semibold uppercase tracking-widest hover:bg-[#D4AF37] hover:border-[#D4AF37] transition duration-300">Custom Order</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES / WHY CHOOSE US -->
+    <section class="bg-white py-12 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4 space-y-2">
+                    <i class="fa-solid fa-hands-holding-child text-2xl text-[#D2143A]"></i>
+                    <h4 class="text-xs font-bold uppercase tracking-wider">100% Handmade</h4>
+                    <p class="text-[11px] text-gray-500">Authentic artisan craftsmanship</p>
+                </div>
+                <div class="p-4 space-y-2">
+                    <i class="fa-solid fa-gem text-2xl text-[#D4AF37]"></i>
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Premium Quality</h4>
+                    <p class="text-[11px] text-gray-500">Finest glass beads & bases</p>
+                </div>
+                <div class="p-4 space-y-2">
+                    <i class="fa-solid fa-wand-magic-sparkles text-2xl text-[#4A3B32]"></i>
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Custom Tailored</h4>
+                    <p class="text-[11px] text-gray-500">Built to your specifications</p>
+                </div>
+                <div class="p-4 space-y-2">
+                    <i class="fa-solid fa-earth-africa text-2xl text-emerald-700"></i>
+                    <h4 class="text-xs font-bold uppercase tracking-wider">Global Shipping</h4>
+                    <p class="text-[11px] text-gray-500">Bringing heritage to your doorstep</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURATED SHOPPING E-COMMERCE SECTION -->
+    <section id="shop" class="py-20 bg-[#FAFAFA] relative">
+        <div class="absolute inset-0 maasai-pattern pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-[#D2143A] text-xs font-bold uppercase tracking-widest">Our Collections</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold mt-2">Explore Masterpiece Beadwork</h2>
+                <div class="w-16 h-[2px] bg-[#D4AF37] mx-auto mt-4"></div>
+            </div>
+
+            <!-- Category Filtering Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Product 1 -->
+                <div class="bg-white group border border-gray-100 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-square">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600" alt="Maasai Beaded Shoes" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 left-3 bg-[#D2143A] text-white text-[9px] font-bold tracking-widest px-2 py-1 uppercase">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-gray-400 text-[11px] uppercase tracking-wider block mb-1">Footwear</span>
+                        <h3 class="serif-title text-xl font-bold text-gray-900">Luxury Maasai Beaded Shoes</h3>
+                        <p class="text-gray-600 text-xs mt-2 line-clamp-2">Custom-contoured, comfortable footwear wrapped in premium, vibrant micro-bead geometric patterns.</p>
+                        <div class="mt-4 flex justify-between items-center pt-4 border-t border-gray-50">
+                            <span class="text-lg font-bold text-[#111111]">KES 6,500</span>
+                            <div class="flex space-x-2">
+                                <button onclick="addToCart('Luxury Maasai Beaded Shoes', 6500)" class="bg-[#111111] text-white text-[10px] uppercase font-bold tracking-widest px-3 py-2 hover:bg-[#D2143A] transition">Add to Cart</button>
+                                <a href="https://wa.me/254700000000?text=I%20am%20interested%20in%20the%20Luxury%20Maasai%20Beaded%20Shoes" target="_blank" class="bg-emerald-600 text-white p-2 text-xs flex items-center hover:bg-emerald-700 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white group border border-gray-100 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-square">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=600" alt="Maasai Beaded Necklaces" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-gray-400 text-[11px] uppercase tracking-wider block mb-1">Jewelry</span>
+                        <h3 class="serif-title text-xl font-bold text-gray-900">Royal Shanga Heritage Necklace</h3>
+                        <p class="text-gray-600 text-xs mt-2 line-clamp-2">Traditional circular statement collar meticulously woven with modern clasp updates.</p>
+                        <div class="mt-4 flex justify-between items-center pt-4 border-t border-gray-50">
+                            <span class="text-lg font-bold text-[#111111]">KES 4,200</span>
+                            <div class="flex space-x-2">
+                                <button onclick="addToCart('Royal Shanga Heritage Necklace', 4200)" class="bg-[#111111] text-white text-[10px] uppercase font-bold tracking-widest px-3 py-2 hover:bg-[#D2143A] transition">Add to Cart</button>
+                                <a href="https://wa.me/254700000000?text=I%20am%20interested%20in%20the%20Royal%20Shanga%20Heritage%20Necklace" target="_blank" class="bg-emerald-600 text-white p-2 text-xs flex items-center hover:bg-emerald-700 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white group border border-gray-100 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-square">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600" alt="Beaded Tech Accessories" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 left-3 bg-[#D4AF37] text-[#111111] text-[9px] font-bold tracking-widest px-2 py-1 uppercase">Modern Tech</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-gray-400 text-[11px] uppercase tracking-wider block mb-1">Tech Cases</span>
+                        <h3 class="serif-title text-xl font-bold text-gray-900">Custom Bead Phone Case</h3>
+                        <p class="text-gray-600 text-xs mt-2 line-clamp-2">Drop-tested protective shell featuring fully customized hand-laid luxury bead patterns.</p>
+                        <div class="mt-4 flex justify-between items-center pt-4 border-t border-gray-50">
+                            <span class="text-lg font-bold text-[#111111]">KES 2,500</span>
+                            <div class="flex space-x-2">
+                                <button onclick="addToCart('Custom Bead Phone Case', 2500)" class="bg-[#111111] text-white text-[10px] uppercase font-bold tracking-widest px-3 py-2 hover:bg-[#D2143A] transition">Add to Cart</button>
+                                <a href="https://wa.me/254700000000?text=I%20am%20interested%20in%20the%20Custom%20Bead%20Phone%20Case" target="_blank" class="bg-emerald-600 text-white p-2 text-xs flex items-center hover:bg-emerald-700 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND STORY & ABOUT US -->
+    <section id="about" class="bg-[#111111] text-white py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <span class="text-[#D2143A] text-xs font-bold uppercase tracking-widest block">The Heart of Shanga Artistry</span>
+                <h2 class="serif-title text-3xl sm:text-5xl font-light">Preserving Heritage, <br><span class="italic text-[#D4AF37] font-normal">Cultivating Creative Blooms</span></h2>
+                <p class="text-gray-300 text-sm font-light leading-relaxed">
+                    MO KISKO CRAFTS is born from a passion to honor traditional Maasai beadwork by elevating it into upscale contemporary life. Every bead placed represents history, community storytelling, and fine intentional craftsmanship.
+                </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-gray-800">
+                    <div>
+                        <h4 class="text-[#D4AF37] font-bold uppercase text-xs tracking-wider mb-2">Our Mission</h4>
+                        <p class="text-gray-400 text-xs font-light">To celebrate African heritage through innovative handcrafted beadwork that inspires beauty, culture, and individuality globally.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-[#D2143A] font-bold uppercase text-xs tracking-wider mb-2">Our Vision</h4>
+                        <p class="text-gray-400 text-xs font-light">To become a leading premium African craft brand recognized globally for authentic and innovative bead artistry.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="border-2 border-[#D4AF37] absolute inset-4 z-0 translate-x-4 translate-y-4"></div>
+                <img src="https://images.unsplash.com/photo-1527269537047-40fbe50342a5?q=80&w=800" alt="Artisan Crafting" class="relative z-10 w-full object-cover grayscale opacity-90">
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOM ORDERS WORKSHOP FORM -->
+    <section id="custom" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <i class="fa-solid fa-compass-drafting text-3xl text-[#D2143A] mb-2"></i>
+                <h2 class="serif-title text-3xl font-bold">Commission Custom Beadwork Designs</h2>
+                <p class="text-gray-500 text-xs uppercase tracking-widest mt-2">Tailored to your creative specifications</p>
+            </div>
+
+            <form class="bg-[#FAFAFA] border border-gray-100 p-8 space-y-6 shadow-sm" onsubmit="event.preventDefault(); alert('Thank you! Your custom design request has been received. Our master artisan will send your quote within 24 hours.');">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase font-bold tracking-wider text-gray-700 mb-2">Product Canvas Type</label>
+                        <select class="w-full bg-white border border-gray-200 px-4 py-3 text-xs focus:outline-none focus:border-[#D2143A]">
+                            <option>Custom Designed Shoes</option>
+                            <option>Custom Phone Case Artwork</option>
+                            <option>Custom Laptop Premium Case</option>
+                            <option>Custom Jewelry Piece</option>
+                            <option>Corporate & Event Custom Gifts</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase font-bold tracking-wider text-gray-700 mb-2">Primary Color Scheme Accent</label>
+                        <select class="w-full bg-white border border-gray-200 px-4 py-3 text-xs focus:outline-none focus:border-[#D2143A]">
+                            <option>Traditional (Maasai Red, Black, White)</option>
+                            <option>Royal Luxe (Gold, Metallic, Cream)</option>
+                            <option>Earthy Vibrant (Ochre, Browns, Forest Amber)</option>
+                            <option>Custom Spec (Describe below)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase font-bold tracking-wider text-gray-700 mb-2">Upload Reference Image / Layout Mockup</label>
+                    <input type="file" class="w-full bg-white border border-gray-200 text-xs px-4 py-3 file:mr-4 file:py-1 file:px-2 file:border-0 file:text-xs file:font-semibold file:bg-[#111111] file:text-white hover:file:bg-[#D2143A]">
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase font-bold tracking-wider text-gray-700 mb-2">Design Specifications & Sizing Requirements</label>
+                    <textarea rows="4" placeholder="Describe layout patterns, specific sizes, corporate branding requirements or initial conceptual requests..." class="w-full bg-white border border-gray-200 p-4 text-xs focus:outline-none focus:border-[#D2143A]"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#111111] text-white text-xs font-bold uppercase tracking-widest py-4 hover:bg-[#D2143A] transition duration-300">Request Bespoke Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- HERITAGE KNOWLEDGE BLOG -->
+    <section id="blog" class="py-20 bg-[#FAFAFA] border-t border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12 flex flex-col sm:flex-row justify-between items-baseline">
+                <div>
+                    <span class="text-[#D2143A] text-xs font-bold uppercase tracking-widest">Cultural Narratives</span>
+                    <h2 class="serif-title text-3xl font-bold mt-1">The Shanga Chronicles</h2>
+                </div>
+                <a href="#" class="text-xs font-semibold uppercase tracking-wider text-[#D4AF37] hover:text-[#D2143A] transition mt-2 sm:mt-0">View All Essays →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Blog Item 1 -->
+                <article class="bg-white p-6 border border-gray-100">
+                    <span class="text-[10px] text-gray-400 uppercase font-bold">History & Tradition</span>
+                    <h3 class="serif-title text-xl font-bold mt-2 mb-3 hover:text-[#D2143A] cursor-pointer transition">The Meaning of Maasai Bead Colors</h3>
+                    <p class="text-gray-600 text-xs leading-relaxed font-light mb-4">Every shade woven holds structured value. Discover what Red (Strength) and White (Peace) convey within standard tribal artistic lineage.</p>
+                    <a href="#" class="text-xs font-bold text-[#111111] underline hover:text-[#D2143A]">Read Essay</a>
+                </article>
+
+                <!-- Blog Item 2 -->
+                <article class="bg-white p-6 border border-gray-100">
+                    <span class="text-[10px] text-gray-400 uppercase font-bold">Styling Guides</span>
+                    <h3 class="serif-title text-xl font-bold mt-2 mb-3 hover:text-[#D2143A] cursor-pointer transition">Fashion Styling with Beaded Accessories</h3>
+                    <p class="text-gray-600 text-xs leading-relaxed font-light mb-4">How to fluidly accent modern corporate couture and elegant evening dresses using structural geometric African bead statements.</p>
+                    <a href="#" class="text-xs font-bold text-[#111111] underline hover:text-[#D2143A]">Read Essay</a>
+                </article>
+
+                <!-- Blog Item 3 -->
+                <article class="bg-white p-6 border border-gray-100">
+                    <span class="text-[10px] text-gray-400 uppercase font-bold">Artisan Economy</span>
+                    <h3 class="serif-title text-xl font-bold mt-2 mb-3 hover:text-[#D2143A] cursor-pointer transition">Handmade Crafts in Kenya: A New Era</h3>
+                    <p class="text-gray-600 text-xs leading-relaxed font-light mb-4">An insight into how local digitization is preserving vital structural craftsmanship fields across rural artisan hubs globally.</p>
+                    <a href="#" class="text-xs font-bold text-[#111111] underline hover:text-[#D2143A]">Read Essay</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT PROFILE & ENGAGEMENT SECTION -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12">
+            <div class="space-y-6">
+                <h2 class="serif-title text-3xl font-bold">Connect With Our Studio</h2>
+                <p class="text-gray-600 text-xs font-light leading-relaxed">
+                    Have questions regarding scaling sizes, corporate events partnerships, or wholesale order pricing models? Get in touch immediately.
+                </p>
+                
+                <div class="space-y-4 pt-4 text-xs">
+                    <div class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-[#D2143A] w-5"></i>
+                        <span class="text-gray-700">info@mokiskocrafts.co.ke</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-[#D2143A] w-5"></i>
+                        <span class="text-gray-700">+254 700 000 000</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fa-solid fa-location-dot text-[#D2143A] w-5"></i>
+                        <span class="text-gray-700">Nairobi Cultural Arts Hub, Kenya</span>
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <a href="https://wa.me/254700000000" target="_blank" class="inline-flex items-center space-x-2 bg-emerald-600 text-white font-bold tracking-widest text-[11px] uppercase px-6 py-3 hover:bg-emerald-700 transition">
+                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                        <span>Chat via WhatsApp Support</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Message Input Box -->
+            <div class="bg-[#FAFAFA] border border-gray-100 p-6">
+                <h4 class="text-xs font-bold uppercase tracking-widest mb-4">Send a Direct Message</h4>
+                <div class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full bg-white border border-gray-200 text-xs p-3 focus:outline-none focus:border-[#D2143A]">
+                    <input type="email" placeholder="Your Email Address" class="w-full bg-white border border-gray-200 text-xs p-3 focus:outline-none focus:border-[#D2143A]">
+                    <textarea placeholder="Write message summary here..." rows="4" class="w-full bg-white border border-gray-200 text-xs p-3 focus:outline-none focus:border-[#D2143A]"></textarea>
+                    <button class="bg-[#111111] text-white text-[10px] font-bold uppercase tracking-widest px-6 py-3 hover:bg-[#D2143A] transition">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOPPING CART SLIDEOUT DRAWER -->
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 max-w-sm w-full bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-[#111111] text-white">
+            <h3 class="serif-title text-xl font-bold">Your Bag</h3>
+            <button onclick="toggleCart()" class="text-white hover:text-[#D2143A] text-lg"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div id="cart-items" class="p-6 flex-1 overflow-y-auto space-y-4 text-xs text-gray-700">
+            <!-- Dynamic products render here -->
+            <p class="text-gray-400 text-center py-8">Your shopping selection is empty.</p>
+        </div>
+        <div class="p-6 border-t border-gray-100 space-y-4 bg-[#FAFAFA]">
+            <div class="flex justify-between items-center text-sm font-bold">
+                <span>Estimated Total:</span>
+                <span id="cart-total">KES 0</span>
+            </div>
+            <button onclick="alert('Proceeding to integrated secure checkout gateway...')" class="w-full bg-[#D2143A] text-white text-xs font-bold uppercase tracking-widest py-3 hover:bg-[#111111] transition">Secure Checkout</button>
+        </div>
+    </div>
+
+    <!-- NEWSLETTER FORM INSET -->
+    <section class="bg-gray-100 border-t border-b border-gray-200 py-12 text-center">
+        <div class="max-w-md mx-auto px-4">
+            <h4 class="serif-title text-xl font-bold">Join the MO KISKO Circle</h4>
+            <p class="text-gray-500 text-xs mt-1 mb-4">Receive exclusive offers, artisan essays, and priority booking on customized design drops.</p>
+            <div class="flex">
+                <input type="email" placeholder="Enter email..." class="flex-1 bg-white border border-gray-300 text-xs px-4 focus:outline-none focus:border-[#D2143A]">
+                <button class="bg-[#111111] text-white text-xs font-bold tracking-widest uppercase px-6 py-3 hover:bg-[#D2143A] transition">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER MATRICES -->
+    <footer class="bg-[#111111] text-white pt-16 pb-8 border-t-2 border-[#D4AF37]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 text-xs font-light text-gray-400">
+            <div class="space-y-4">
+                <span class="serif-title text-xl font-bold tracking-wider text-white">MO KISKO <span class="text-[#D2143A]">CRAFTS</span></span>
+                <p class="leading-relaxed text-[11px]">"Where Heritage Meets Creative Blooms"<br>Authentic luxury bead artistry modernizing native design matrices dynamically.</p>
+                <div class="flex space-x-4 text-white text-sm pt-2">
+                    <a href="#" class="hover:text-[#D2143A]"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-[#D2143A]"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-[#D2143A]"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3 text-[11px]">Quick Links</h4>
+                <ul class="space-y-2 text-[11px]">
+                    <li><a href="#shop" class="hover:text-white transition">Shop Collections</a></li>
+                    <li><a href="#custom" class="hover:text-white transition">Bespoke Design Requests</a></li>
+                    <li><a href="#about" class="hover:text-white transition">Our Legacy & Mission</a></li>
+                    <li><a href="#blog" class="hover:text-white transition">The Shanga Chronicles</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3 text-[11px]">Client Advisory</h4>
+                <ul class="space-y-2 text-[11px]">
+                    <li><a href="#" class="hover:text-white transition">Sizing & Fitting Guides</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shipping & Customs Rates</a></li>
+                    <li><a href="#" class="hover:text-white transition">Care for Beaded Accents</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3 text-[11px]">Legal Foundations</h4>
+                <ul class="space-y-2 text-[11px]">
+                    <li><a href="#" class="hover:text-white transition">Privacy Management</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-gray-800 text-center text-[10px] text-gray-600">
+            Copyright © 2026 MO KISKO CRAFTS. All Rights Reserved. Crafted with respect for cultural heritage.
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE UTILITIES SCRIPT -->
+    <script>
+        // Shopping Cart Implementation Array
+        let cart = [];
+        
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('translate-x-full');
+        }
+
+        function addToCart(name, price) {
+            cart.push({ name, price });
+            updateCartUI();
+            // Open the cart automatically to show feedback to the customer
+            document.getElementById('cart-drawer').classList.remove('translate-x-full');
+        }
+
+        function updateCartUI() {
+            document.getElementById('cart-count').innerText = cart.length;
+            const itemsContainer = document.getElementById('cart-items');
+            
+            if (cart.length === 0) {
+                itemsContainer.innerHTML = '<p class="text-gray-400 text-center py-8">Your shopping selection is empty.</p>';
+                document.getElementById('cart-total').innerText = 'KES 0';
+                return;
+            }
+
+            let html = '<ul class="space-y-3">';
+            let total = 0;
+            cart.forEach((item, index) => {
+                total += item.price;
+                html += `
+                    <li class="flex justify-between items-center pb-2 border-b border-gray-100">
+                        <div>
+                            <p class="font-bold text-gray-900">${item.name}</p>
+                            <p class="text-gray-500 text-[11px]">KES ${item.price.toLocaleString()}</p>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-700 text-xs"><i class="fa-solid fa-trash-can"></i></button>
+                    </li>
+                `;
+            });
+            html += '</ul>';
+            itemsContainer.innerHTML = html;
+            document.getElementById('cart-total').innerText = 'KES ' + total.toLocaleString();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        // Mobile Navigation Toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            alert('Mobile navigation layout overlay triggered. Links match page anchor definitions.');
+        });
+    </script>
+</body>
+</html>
